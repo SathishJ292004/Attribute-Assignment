@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Web Page</title>
+<style>        
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+#acls{
+        background-color: skyblue;
+        text-align: center;
+        padding: 20px;
+    }
+
+#bcls {
+        background-color: lightgreen;
+        padding: 15px;
+    }
+
+#bcls ul {
+        list-style: none;
+        text-align: center;
+   }
+
+#bcls ul li {
+        display: inline;
+        margin: 20px;
+    }
+
+#ccls {
+        padding: 20px;
+        overflow: auto;
+    }
+
+.image {
+        float: left;
+        width: 40%;
+    }
+
+.image img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+.table {
+        float: right;
+        width: 55%;
+       }
+
+table {
+        width: 100%;
+        border-collapse: collapse;
+        height: 400px;
+       }
+
+th,td {
+        border: 1px solid black;
+        padding: 10px;
+        text-align: center;
+       }
+#dcls {
+        background-color: black;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        clear: both;
+      }
+</style>
+</head>
+<body>
+    <div id="acls">
+        <h1>ABC Engineering College</h1>
+    </div>
+    <div id="bcls">
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Courses</li>
+            <li>Contact</li>
+        </ul>
+    </div>
+    <div id="ccls">
+        <div class="image">
+            <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=800" alt="College Image">
+        </div>
+        <div class="table">
+            <table>
+                <tr>
+                    <th>Department</th>
+                    <th>Students</th>
+                </tr>
+
+                <tr>
+                    <td>CSE</td>
+                    <td>120</td>
+                </tr>
+
+                <tr>
+                    <td>ECE</td>
+                    <td>100</td>
+                </tr>
+
+                <tr>
+                    <td>EEE</td>
+                    <td>80</td>
+                </tr>
+
+                <tr>
+                    <td>MECH</td>
+                    <td>90</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+    <div id="dcls">
+        © 2026 ABC Engineering College. All Rights Reserved.
+    </div>
+</body>
+</html>
